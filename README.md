@@ -13,13 +13,13 @@ Estudante de **Ciência da Computação na PUCRS** e entusiasta de tecnologia �
 ---
 
 ### 🛠️ Tecnologias e ferramentas que estou estudando
-- **Linguagens:** Java, Python, SQL
+- **Linguagens:** Java, Python e C.
 - **Conceitos & Base:** Algoritmos e Estruturas de Dados, Lógica para Computação, Sistemas Digitais, Cálculo
 - **Ambiente:** Linux, Git & GitHub
 
 ---
 
-### 📂 Projeto em destaque
+### 📂 Repositório em destaque
 - **[Acervo Ciência da Computação — PUCRS](https://github.com/Pedro77778/Ciencia-da-Computacao--PUCRS):** Repositório público com materiais e planos de ensino para ajudar estudantes a adiantar e revisar conteúdos do curso.
 
 ---
