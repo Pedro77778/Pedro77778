@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, eu sou o Pedro! 👋
 
-<!--
-**Pedro77778/Pedro77778** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Ciência da Computação na PUCRS** e entusiasta de tecnologia — da lógica de alto nível até o funcionamento físico das máquinas.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mim
+- 🎓 Cursando **Ciência da Computação** (PUCRS)
+- ☕ Focado em **Java** e Programação Orientada a Objetos
+- ⚙️ Interessado também em **Sistemas Digitais, Elétrica, Hardware e Robótica**
+- 📚 Gosto de organizar e compartilhar materiais para ajudar outros estudantes da área
+
+---
+
+### 🛠️ Tecnologias e ferramentas que estou estudando
+- **Linguagens:** Java, Python, SQL
+- **Conceitos & Base:** Algoritmos e Estruturas de Dados, Lógica para Computação, Sistemas Digitais, Cálculo
+- **Ambiente:** Linux, Git & GitHub
+
+---
+
+### 📂 Projeto em destaque
+- **[Acervo Ciência da Computação — PUCRS](https://github.com/Pedro77778/Ciencia-da-Computacao--PUCRS):** Repositório público com materiais e planos de ensino para ajudar estudantes a adiantar e revisar conteúdos do curso.
+
+---
+
+### 📫 Contato
+- 📧 E-mail: `faculdadepedrocc@gmail.com`
