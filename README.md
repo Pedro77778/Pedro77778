@@ -31,7 +31,4 @@ Estudante de **Ciência da Computação na PUCRS** e entusiasta de tecnologia �
 ---
 
 🌐 **Prefer another language?**  
-• 🇧🇷 **Português**  
-• [🇺🇸 English](https://github.com/Pedro77778/Pedro77778/blob/main/README.en.md) 
-• [🇪🇸 Español](https://github.com/Pedro77778/Pedro77778/blob/main/README.es.md) 
-• [🇨🇳 中文 (Mandarim)](https://github.com/Pedro77778/Pedro77778/blob/main/README.zh.md)
+🇧🇷 **Português** • [🇺🇸 English](https://github.com/Pedro77778/Pedro77778/blob/main/README.en.md) • [🇪🇸 Español](https://github.com/Pedro77778/Pedro77778/blob/main/README.es.md) • [🇨🇳 中文](https://github.com/Pedro77778/Pedro77778/blob/main/README.zh.md) • [🇮🇳 हिन्दी (Hindi)](https://github.com/Pedro77778/Pedro77778/blob/main/README.hi.md) • [🇫🇷 Français](https://github.com/Pedro77778/Pedro77778/blob/main/README.fr.md)
